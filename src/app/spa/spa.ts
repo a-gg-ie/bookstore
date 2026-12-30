@@ -8,6 +8,7 @@ import { Component } from '@angular/core';
 })
 export class Spa {
   book: any;
+  id: any;
    constructor(private api_service: Api, private cdr:ChangeDetectorRef, private ar:ActivatedRoute) { }
 
 ngOnInit() {
