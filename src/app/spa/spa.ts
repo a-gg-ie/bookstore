@@ -1,0 +1,20 @@
+import { Component } from '@angular/core';
+
+@Component({
+  imports: [],
+  selector: 'app-spa',
+  styleUrl: './spa.css',
+  templateUrl: './spa.html',
+})
+export class Spa {
+  book: any;
+   constructor(private api_service: Api, private cdr:ChangeDetectorRef, private ar:ActivatedRoute) { }
+
+ngOnInit() {
+  this.id = this.ar.snapshot.params['id'];
+  this.api_service.getBookById(this.id).subscribe((res: any) => {
+    this.book = res;
+    this.cdr.detectChanges();
+  });
+}
+}
