@@ -2,7 +2,7 @@ import { ChangeDetectorRef, Component } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { Api } from '../api';
 @Component({
-  imports: [],
+  imports: [RouterLink],
   selector: 'app-spa',
   styleUrl: './spa.css',
   templateUrl: './spa.html',

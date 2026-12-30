@@ -5,11 +5,11 @@
         @for (item of cards; track item.id) {
         <div class="col-3">
             <div class="card" style="width: 18rem;">
-                <img src="{{ item.image }}" class="card-img-top" alt="...">
+                <a [routerLink]="['/book', item.id]" class="btn btn-primary">View details</a>
                 <div class="card-body">
                     <img src="{{ item.formats['image/jpeg'] }}" class="card-img-top" alt="{{ item.title }}">
-<h5 class="card-title">{{ item.title }}</h5>
-<p class="card-text">{{ item.authors[0]?.name }}</p>
+                    <h5 class="card-title">{{ item.title }}</h5>
+                    <p class="card-text">{{ item.authors[0]?.name }}</p>
                 </div>
             </div>
         </div>

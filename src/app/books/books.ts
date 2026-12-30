@@ -8,7 +8,7 @@ import { RouterLink } from '@angular/router';
   styleUrl: './books.css',
   templateUrl: './books.html',
 })
-export class Product {
+export class Books {
   cards: any[] = [];
   constructor(private api_service: Api, private cdr: ChangeDetectorRef) {}
   ngOnInit() {
