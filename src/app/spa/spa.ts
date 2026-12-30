@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
-
+import { ChangeDetectorRef, Component } from '@angular/core';
+import { ActivatedRoute, RouterLink } from '@angular/router';
+import { Api } from '../api';
 @Component({
   imports: [],
   selector: 'app-spa',
