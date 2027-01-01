@@ -1,0 +1,8 @@
+{
+  "/gutendex": {
+    "target": "https://gutendex.com",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": { "^/gutendex": "" }
+  }
+}

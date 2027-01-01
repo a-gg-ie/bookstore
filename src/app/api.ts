@@ -9,10 +9,10 @@ import { Injectable, Service } from '@angular/core';
 export class Api {
     constructor(private http: HttpClient) { }
     getBooks() {
-        return this.http.get('https://gutendex.com/books/');
+        return this.http.get('/gutendex/books/');
     }
     getBookById(id: string) {
-        return this.http.get(`https://gutendex.com/books/${id}/`);
+        return this.http.get(`/gutendex/books/${id}/`);
     }
 
 }
